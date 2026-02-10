@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CricSocial - Cricket Community</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-cricket-ball"></i>
+                <span>CricSocial</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search matches, players, news...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="#"><i class="fas fa-fire"></i> Live</a>
+                <a href="#"><i class="fas fa-newspaper"></i> News</a>
+                <a href="#"><i class="fas fa-trophy"></i> Tournaments</a>
+                <a href="#"><i class="fas fa-users"></i> Community</a>
+                <a href="#" class="user-profile">
+                    <img src="https://i.pravatar.cc/40" alt="User">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Left Sidebar -->
+        <div class="sidebar left-sidebar">
+            <div class="sidebar-section">
+                <h3>Live Matches</h3>
+                <div class="match-card live">
+                    <div class="teams">
+                        <div class="team">
+                            <img src="https://flagcdn.com/w40/in.png" alt="IND">
+                            <span>IND</span>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="team">
+                            <img src="https://flagcdn.com/w40/pk.png" alt="PAK">
+                            <span>PAK</span>
+                        </div>
+                    </div>
+                    <div class="score">
+                        <div>287/4 (45.2)</div>
+                        <div>241/8 (50.0)</div>
+                    </div>
+                    <div class="match-status">
+                        <span class="live-badge">LIVE</span>
+                        <span>IND need 47 runs in 28 balls</span>
+                    </div>
+                </div>
+                
+                <div class="match-card">
+                    <div class="teams">
+                        <div class="team">
+                            <img src="https://flagcdn.com/w40/au.png" alt="AUS">
+                            <span>AUS</span>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="team">
+                            <img src="https://flagcdn.com/w40/gb-eng.png" alt="ENG">
+                            <span>ENG</span>
+                        </div>
+                    </div>
+                    <div class="score">
+                        <div>312 (49.5)</div>
+                        <div>189/5 (32.1)</div>
+                    </div>
+                    <div class="match-status">
+                        <span class="upcoming">Starts in 2 hrs</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>Top Players</h3>
+                <div class="player-list">
+                    <div class="player">
+                        <img src="https://i.pravatar.cc/40?img=1" alt="Player">
+                        <span>Virat Kohli</span>
+                        <span class="rating">9.8</span>
+                    </div>
+                    <div class="player">
+                        <img src="https://i.pravatar.cc/40?img=2" alt="Player">
+                        <span>Babar Azam</span>
+                        <span class="rating">9.5</span>
+                    </div>
+                    <div class="player">
+                        <img src="https://i.pravatar.cc/40?img=3" alt="Player">
+                        <span>Jos Buttler</span>
+                        <span class="rating">9.3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Feed -->
+        <div class="main-content">
+            <!-- Create Post -->
+            <div class="create-post">
+                <div class="post-input">
+                    <img src="https://i.pravatar.cc/50" alt="User">
+                    <input type="text" placeholder="Share your cricket thoughts...">
+                </div>
+                <div class="post-actions">
+                    <button><i class="fas fa-video"></i> Live Video</button>
+                    <button><i class="fas fa-image"></i> Photo/Video</button>
+                    <button><i class="fas fa-poll"></i> Poll</button>
+                    <button class="post-btn">Post</button>
+                </div>
+            </div>
+
+            <!-- Posts Feed -->
+            <div class="feed">
+                <!-- Post 1 -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/45?img=4" alt="User">
+                        <div class="post-info">
+                            <h4>Cricket Lover</h4>
+                            <span>2 hours ago</span>
+                        </div>
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                    <div class="post-content">
+                        <p>What an amazing century by Virat Kohli! The chase master does it again under pressure. 🏏🔥 #INDvPAK #ViratKohli</p>
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Cricket Match">
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 2.5k</span>
+                        <span><i class="fas fa-comment"></i> 348</span>
+                        <span><i class="fas fa-share"></i> 124</span>
+                    </div>
+                    <div class="post-actions">
+                        <button><i class="far fa-heart"></i> Like</button>
+                        <button><i class="far fa-comment"></i> Comment</button>
+                        <button><i class="far fa-share-square"></i> Share</button>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/45?img=5" alt="User">
+                        <div class="post-info">
+                            <h4>Stats Guru</h4>
+                            <span>5 hours ago</span>
+                        </div>
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                    <div class="post-content">
+                        <p>Breaking: India has won 7 out of the last 10 matches against Pakistan in ICC events. The dominance continues! 📊 #CricketStats #INDvPAK</p>
+                        <div class="poll">
+                            <h4>Who will win today's match?</h4>
+                            <div class="poll-option">
+                                <div class="poll-bar" style="width: 65%"></div>
+                                <span>India - 65%</span>
+                            </div>
+                            <div class="poll-option">
+                                <div class="poll-bar" style="width: 35%"></div>
+                                <span>Pakistan - 35%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 1.8k</span>
+                        <span><i class="fas fa-comment"></i> 421</span>
+                        <span><i class="fas fa-share"></i> 89</span>
+                    </div>
+                    <div class="post-actions">
+                        <button><i class="far fa-heart"></i> Like</button>
+                        <button><i class="far fa-comment"></i> Comment</button>
+                        <button><i class="far fa-share-square"></i> Share</button>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/45?img=6" alt="User">
+                        <div class="post-info">
+                            <h4>Cricket Analyst</h4>
+                            <span>1 day ago</span>
+                        </div>
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                    <div class="post-content">
+                        <p>The rise of T20 leagues around the world is changing cricket dynamics. Which league do you think is the best? 
+                        <br>1. IPL 🇮🇳
+                        <br>2. PSL 🇵🇰
+                        <br>3. BBL 🇦🇺
+                        <br>4. CPL 🌴
+                        <br>5. The Hundred 🏴󠁧󠁢󠁥󠁮󠁧󠁿</p>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-heart"></i> 3.2k</span>
+                        <span><i class="fas fa-comment"></i> 847</span>
+                        <span><i class="fas fa-share"></i> 210</span>
+                    </div>
+                    <div class="post-actions">
+                        <button><i class="far fa-heart"></i> Like</button>
+                        <button><i class="far fa-comment"></i> Comment</button>
+                        <button><i class="far fa-share-square"></i> Share</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <div class="sidebar right-sidebar">
+            <div class="sidebar-section">
+                <h3>Upcoming Matches</h3>
+                <div class="upcoming-match">
+                    <div class="match-teams">
+                        <span>NZ vs SA</span>
+                        <span>Tomorrow, 10:30 AM</span>
+                    </div>
+                    <button class="reminder-btn">Set Reminder</button>
+                </div>
+                <div class="upcoming-match">
+                    <div class="match-teams">
+                        <span>AFG vs BAN</span>
+                        <span>Oct 15, 2:00 PM</span>
+                    </div>
+                    <button class="reminder-btn">Set Reminder</button>
+                </div>
+                <div class="upcoming-match">
+                    <div class="match-teams">
+                        <span>ENG vs AUS</span>
+                        <span>Oct 16, 6:00 PM</span>
+                    </div>
+                    <button class="reminder-btn">Set Reminder</button>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>Trending Hashtags</h3>
+                <div class="hashtags">
+                    <a href="#">#WorldCup2023</a>
+                    <a href="#">#INDvPAK</a>
+                    <a href="#">#ViratKohli</a>
+                    <a href="#">#Cricket</a>
+                    <a href="#">#T20WorldCup</a>
+                    <a href="#">#IPL2024</a>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>Featured Groups</h3>
+                <div class="group">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <h4>Cricket Fans Worldwide</h4>
+                        <span>125k members</span>
+                    </div>
+                    <button>Join</button>
+                </div>
+                <div class="group">
+                    <i class="fas fa-chart-line"></i>
+                    <div>
+                        <h4>Fantasy League Experts</h4>
+                        <span>58k members</span>
+                    </div>
+                    <button>Join</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>CricSocial</h4>
+                <p>The ultimate social platform for cricket lovers worldwide. Connect, share and celebrate cricket.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 CricSocial. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
